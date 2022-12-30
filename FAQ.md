@@ -1,4 +1,4 @@
-Welcome to the FAQ. If your problem is not here, try <page to fix other problems>.
+Welcome to the FAQ. If your problem is not here, try (page to fix other problems).
 
 Q: Help! Sodium isn't improving my FPS.
 A: Make sure Sodium is installed. Your video settings screen will look very different if it is. Restart your PC, or the game. If the issue persists, please seek help by creating a thread in #mod-support on the Sodium Discord. Do not open an issue here.
