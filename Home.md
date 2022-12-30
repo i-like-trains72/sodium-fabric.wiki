@@ -1,0 +1,2 @@
+Welcome to the sodium-fabric wiki! Please use the links below as needed. If you need to report a bug that is **not** listed (please take a few minutes to double check), please use the issue tracker. 
+
