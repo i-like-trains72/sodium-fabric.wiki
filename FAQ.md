@@ -1,4 +1,4 @@
-Welcome to the FAQ. If your problem is not here, try (page to fix other problems).
+Welcome to the FAQ. If your problem is not here, try (page to fix other problems). If you are trying to collect information for a bug report, use (link to the page)
 
 _Q: Help! Sodium isn't improving my FPS._
 
